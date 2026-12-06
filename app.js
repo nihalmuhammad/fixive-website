@@ -5,7 +5,7 @@
 
 // Business WhatsApp number in international format without + or spaces, e.g. '9665XXXXXXXX'.
 // While it is empty, every WhatsApp button on the site stays hidden.
-const WHATSAPP_NUMBER = '';
+const WHATSAPP_NUMBER = '971509562665';
 const FORM_ENDPOINT = 'https://formsubmit.co/ajax/nhlcvsbus@gmail.com';
 
 document.addEventListener('DOMContentLoaded', () => {
