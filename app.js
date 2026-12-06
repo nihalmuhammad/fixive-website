@@ -18,7 +18,11 @@ document.addEventListener('DOMContentLoaded', () => {
       link.classList.add('hidden');
       return;
     }
-    const text = t('Hello Fixive, I would like to ask about a pilot.', 'مرحبًا Fixive، أرغب بالسؤال عن التجربة.');
+    // Starts with "Fixive enquiry" so it stands out from other chats on this shared number.
+    const text = t(
+      'Fixive enquiry (fixivetech.com)\nHello, I would like to ask about a free Fixive pilot for my fridges and freezers.',
+      'استفسار Fixive (fixivetech.com)\nمرحبًا، أرغب بالسؤال عن تجربة Fixive المجانية لثلاجاتي وفريزراتي.'
+    );
     link.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
     link.target = '_blank';
     link.rel = 'noopener';
