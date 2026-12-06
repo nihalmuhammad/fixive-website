@@ -1,0 +1,8 @@
+# macOS folder metadata
+.DS_Store
+
+# Dependencies and local secrets (none today; kept out in case they are added)
+node_modules/
+.env
+.env.*
+!.env.example
