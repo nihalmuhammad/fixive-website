@@ -3,177 +3,265 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fixive | مراقبة الثلاجات والفريزرات للمطابخ التجارية في السعودية</title>
+  <meta name="description" content="تراقب Fixive غرف التبريد والفريزرات ليلًا ونهارًا وتنبّهك للوحدة التي بدأت تتعب، لتصلحها قبل أن تخسر بضاعتك. الأحساء والدمام والرياض.">
+  <meta name="theme-color" content="#050506">
+  <link rel="canonical" href="https://fixivetech.com/ar/">
+  <link rel="alternate" hreflang="en" href="https://fixivetech.com/">
+  <link rel="alternate" hreflang="ar" href="https://fixivetech.com/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://fixivetech.com/">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-  <title>Fixive | مراقبة معدات المطابخ والصيانة الوقائية</title>
-  <meta name="description" content="تراقب Fixive معدات المطابخ التجارية في السعودية، بدءًا بالتبريد، لاكتشاف المشاكل قبل أن تسبب توقف العمل.">
-  <meta property="og:title" content="Fixive | اكتشف أعطال معدات مطبخك قبل أن يتوقف عملك">
-  <meta property="og:description" content="مراقبة معدات المطابخ والصيانة الوقائية للمطاعم ومحلات المواد الغذائية في السعودية. نبدأ بالتبريد. مرحلة تجريبية.">
+  <meta property="og:title" content="Fixive | اعرف أن ثلاجتك تتعطل قبل أن تخسر بضاعتك">
+  <meta property="og:description" content="مراقبة التبريد والصيانة الوقائية للمطاعم والمنشآت الغذائية في السعودية. تجربة مجانية في الأحساء والدمام والرياض.">
   <meta property="og:image" content="https://fixivetech.com/assets/og-image.jpg">
   <meta property="og:url" content="https://fixivetech.com/ar/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fixive">
+  <meta property="og:locale" content="ar_SA">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="alternate" hreflang="en" href="https://fixivetech.com/">
-  <link rel="alternate" hreflang="ar" href="https://fixivetech.com/ar/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Sora:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="الصفحة الرئيسية">
-      <span class="brand-mark"><svg viewBox="0 0 64 64" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 52V12H48" stroke="#0b0f16" stroke-width="7"/><path d="M18 33H27L32 24L38 42L42 33H48" stroke="#ffffff" stroke-width="5.5"/></svg></span>
-      <span><strong>Fixive</strong><small>صيانة وقائية</small></span>
-    </a>
-    <nav class="desktop-nav" aria-label="التنقل الرئيسي">
-      <a href="#problem">لماذا</a>
-      <a href="#workflow">كيف يعمل</a>
-      <a href="#built">ما تم بناؤه</a>
-      <a href="#roadmap">خارطة الطريق</a>
-      <a href="#pilot">التجربة</a>
-      <a class="lang-switch" href="../" lang="en">English</a>
-    </nav>
-    <a class="header-cta" href="#waitlist-form-section"><i data-lucide="arrow-left"></i> سجّل الآن</a>
-    <button id="mobile-menu-btn" class="menu-button" type="button" aria-label="فتح القائمة"><i data-lucide="menu"></i></button>
-  </header>
+  <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
 
-  <div id="mobile-menu" class="mobile-menu hidden">
-    <a href="#problem">لماذا</a>
-    <a href="#workflow">كيف يعمل</a>
-    <a href="#built">ما تم بناؤه</a>
-    <a href="#roadmap">خارطة الطريق</a>
-    <a href="#pilot">التجربة</a>
-    <a href="#waitlist-form-section">اطلب تجربة مجانية</a>
-    <a class="lang-switch" href="../" lang="en">English</a>
+  <div class="nav-shell">
+    <header class="nav">
+      <a class="brand" href="#top" aria-label="الصفحة الرئيسية لـ Fixive">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="32" fill="#F97316"/><path d="M22 50V16H46" stroke="#0b0f16" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 33H29L33 25L38 41L41 33H46" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Fixive</span>
+      </a>
+      <nav class="nav-links" aria-label="التنقل الرئيسي">
+        <a href="#how">كيف يعمل</a>
+        <a href="#unit">الجهاز</a>
+        <a href="#dashboard">لوحة المتابعة</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+        <a href="../" lang="en" hreflang="en">English</a>
+      </nav>
+      <a class="btn btn-light" href="#pilot">اطلب تجربة مجانية</a>
+      <button id="mobile-menu-btn" class="menu-button" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </header>
   </div>
+  <nav id="mobile-menu" class="mobile-menu hidden" aria-label="قائمة الجوال">
+    <a href="#how">كيف يعمل</a>
+    <a href="#unit">الجهاز</a>
+    <a href="#dashboard">لوحة المتابعة</a>
+    <a href="#faq">الأسئلة الشائعة</a>
+    <a href="#pilot">اطلب تجربة مجانية</a>
+    <a href="../" lang="en" hreflang="en">English</a>
+  </nav>
 
-  <main id="top">
-    <section id="vision" class="hero-section">
+  <main id="main">
+    <span id="top"></span>
+    <!-- Hero -->
+    <section class="hero wrap">
+      <div class="hero-glow" aria-hidden="true"></div>
       <div class="hero-copy">
-        <p class="eyebrow"><span></span> مراقبة معدات المطابخ والصيانة الوقائية. المملكة العربية السعودية.</p>
-        <h1>اكتشف أعطال معدات مطبخك قبل أن يتوقف عملك.</h1>
-        <p class="hero-lede">تركّب Fixive حساسات صغيرة على معدات المطابخ التجارية، بدءًا من الثلاجات والفريزرات. تُؤخذ القراءات كل دقيقة، فتظهر المشكلة تنبيهًا على جوالك، لا عطلًا في وقت الذروة.</p>
-        <div class="hero-actions">
-          <a class="primary-button" href="#waitlist-form-section"><i data-lucide="user-plus"></i> اطلب تجربة مجانية</a>
-          <a class="secondary-button" href="#built"><i data-lucide="layout-dashboard"></i> شاهد ما تم بناؤه</a>
+        <p class="badge"><span class="dot"></span>مراقبة التبريد · الأحساء، الدمام، الرياض</p>
+        <h1>اعرف أن ثلاجتك تتعطل قبل أن تخسر بضاعتك.</h1>
+        <p class="hero-lede">تراقب Fixive غرف التبريد والفريزرات لديك ليلًا ونهارًا، وتنبّهك للوحدة التي بدأت تتعب، فتصلحها في صباح هادئ بدل أن ترمي بضاعتك وقت الذروة.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#pilot">اطلب تجربة مجانية</a>
+          <a class="btn btn-ghost" href="#how">شاهد كيف يعمل</a>
         </div>
-        <p class="stage-note">مرحلة تجريبية تبدأ بالتبريد. الحساسات تعمل حاليًا في مطعم بالأحساء، وتُضاف مواقع أخرى.</p>
+        <p class="proof"><span class="dot dot-live"></span>يعمل الآن في مطاعم بالأحساء</p>
       </div>
-      <div class="hero-panel" aria-label="عرض توضيحي لوحدة تحت المراقبة">
-        <div class="panel-topline"><span>غرفة تبريد</span><strong>عرض توضيحي</strong></div>
-        <div class="health-ring"><span dir="ltr">3.8&deg;C</span><small>الحرارة الآن، الحد 8°م</small></div>
-        <div class="hero-metrics">
-          <div><strong>دقيقة</strong><span>بين كل قراءة وأخرى</span></div>
-          <div><strong>3</strong><span>حساسات لكل وحدة</span></div>
-          <div><strong>24/7</strong><span>تسجيل مستمر حتى عند انقطاع الواي فاي</span></div>
+
+      <div class="stage">
+        <svg class="traces" viewBox="0 0 1200 520" preserveAspectRatio="none" aria-hidden="true">
+          <path class="trace" d="M128 94 H250 V200 H360"/><path class="trace" d="M128 260 H360"/><path class="trace" d="M128 426 H250 V320 H360"/>
+          <path class="trace" d="M1072 94 H950 V200 H840"/><path class="trace" d="M1072 260 H840"/><path class="trace" d="M1072 426 H950 V320 H840"/>
+          <path class="pulse" d="M128 94 H250 V200 H360"/><path class="pulse d2" d="M128 260 H360"/><path class="pulse d4" d="M128 426 H250 V320 H360"/>
+          <path class="pulse out d1" d="M1072 94 H950 V200 H840"/><path class="pulse out d3" d="M1072 260 H840"/><path class="pulse out d5" d="M1072 426 H950 V320 H840"/>
+        </svg>
+        <div class="chip">
+          <video src="../assets/media/unit-fitted.mp4" poster="../assets/media/unit-fitted.jpg" autoplay muted loop playsinline preload="metadata" aria-label="رسم متحرك: جهاز Fixive مركّب على ثلاجة"></video>
         </div>
-        <div class="ticket-strip">
-          <span class="ticket-priority">تنبيه</span>
-          <div><strong>الكمبروسر يعمل لفترة أطول من المعتاد</strong><small>الحرارة ما زالت ضمن الحد. يُنصح بالفحص.</small></div>
+        <div class="node n1"><span class="node-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F4F4F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 14.8V4a2 2 0 0 0-4 0v10.8a4 4 0 1 0 4 0z"/></svg></span><span class="node-label">حرارة الثلاجة</span></div>
+        <div class="node n2"><span class="node-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F4F4F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c1 4 5 5 5 10a5 5 0 0 1-10 0c0-3 2-4 2-7 2 1 3 3 3 5"/></svg></span><span class="node-label">حرارة الكمبروسر</span></div>
+        <div class="node n3"><span class="node-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F4F4F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span class="node-label">استهلاك الكهرباء</span></div>
+        <div class="node n4"><span class="node-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F4F4F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19.5h.01"/></svg></span><span class="node-label">اتصال واي فاي</span></div>
+        <div class="node n5"><span class="node-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F4F4F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18v12H3zM8 20h8M12 16v4"/></svg></span><span class="node-label">لوحة متابعة مباشرة</span></div>
+        <div class="node n6"><span class="node-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#F4F4F5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span><span class="node-label">زيارة صيانة</span></div>
+      </div>
+
+      <div class="figures" aria-label="باختصار">
+        <div class="figure"><b>ليلًا ونهارًا</b><span>مراقبة كل غرفة تبريد، حتى بعد الإغلاق</span></div>
+        <div class="figure"><b>انقطاع الكهرباء</b><span>اعرف هل رجعت كل وحدة للعمل</span></div>
+        <div class="figure"><b>0</b><span>أسلاك مقطوعة أو ألواح مفتوحة</span></div>
+        <div class="figure"><b>سجلّ محفوظ</b><span>تاريخ الحرارة يُحفظ تلقائيًا</span></div>
+      </div>
+    </section>
+
+    <!-- Why -->
+    <section class="section wrap split" aria-labelledby="why-title">
+      <div class="why-copy">
+        <p class="kicker">لماذا Fixive</p>
+        <h2 id="why-title" class="h2">معدات المطبخ نادرًا ما تتعطل فجأة. لكن إشارات الخطر تمرّ دون أن يراها أحد.</h2>
+        <p class="lede">تعطّل غرفة تبريد واحدة قد يعني بضاعة بآلاف الريالات في الزبالة، ومكالمة فني في منتصف الليل.</p>
+        <ul class="points">
+          <li><span class="point-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span><div><h3>اكتشف الثلاجة المتعبة قبل أن تتعطل</h3><p>قد تحافظ الثلاجة على حرارتها بينما يشتغل الكمبروسر أكثر يومًا بعد يوم. Fixive تراقب الحِمل أيضًا.</p></div></li>
+          <li><span class="point-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span><div><h3>كل الفروع من جوالك</h3><p>لكل ثلاجة حدّ حرارة خاص بها. يرى المالك والمدير أي وحدة تحتاج انتباهًا أولًا.</p></div></li>
+          <li><span class="point-icon"><svg viewBox="0 0 24 24" fill="none" stroke="#FF8A3D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></span><div><h3>تأكّد أن الإصلاح نجح فعلًا</h3><p>القراءات قبل كل زيارة وبعدها تبيّن هل رجعت الوحدة لوضعها الطبيعي.</p></div></li>
+        </ul>
+      </div>
+      <div class="media why-media">
+        <video src="../assets/media/fridge-failure.mp4" poster="../assets/media/fridge-failure.jpg" autoplay muted loop playsinline preload="metadata" aria-label="رسم متحرك: غرفة تبريد تتعطل وقت العمل"></video>
+      </div>
+    </section>
+
+    <!-- The unit -->
+    <section id="unit" class="section wrap center" aria-labelledby="unit-title">
+      <p class="kicker">الجهاز</p>
+      <h2 id="unit-title" class="h2">ثلاثة حساسات. جهاز صغير واحد. بدون قطع أو فتح أي شيء.</h2>
+      <div class="media unit-media">
+        <video src="../assets/media/unit-inside.mp4" poster="../assets/media/unit-inside.jpg" autoplay muted loop playsinline preload="metadata" aria-label="رسم متحرك: جهاز Fixive يُفتح ليظهر اللوحة الإلكترونية بداخله"></video>
+      </div>
+      <div class="parts">
+        <div class="card"><b>حساس حرارة الثلاجة</b><p>الحرارة الفعلية التي تجلس فيها بضاعتك.</p></div>
+        <div class="card"><b>حساس حرارة الكمبروسر</b><p>على أنبوب الكمبروسر. يبيّن متى تكون الماكينة تحت ضغط.</p></div>
+        <div class="card"><b>كلامب الكهرباء</b><p>يُركّب حول سلك كهرباء واحد. يبيّن كم يشتغل الكمبروسر.</p></div>
+        <div class="card"><b>واي فاي مع ذاكرة</b><p>يحفظ القراءات وقت الانقطاع ويرسلها عند عودة الاتصال.</p></div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" class="section wrap" aria-labelledby="how-title">
+      <div class="how-head">
+        <div><p class="kicker">كيف يعمل</p><h2 id="how-title" class="h2">تركيب، مراقبة، تحرّك، تأكيد.</h2></div>
+        <p>دورة صيانة كاملة، وليس مجرد حساس آخر. كل تنبيه يُراجَع ويتحوّل إلى خطوة واضحة.</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <div class="step-media"><video src="../assets/media/unit-close.mp4" poster="../assets/media/unit-close.jpg" autoplay muted loop playsinline preload="metadata" aria-label="رسم متحرك: إغلاق الجهاز"></video></div>
+          <div class="step-body"><span class="step-num">01</span><h3>التركيب</h3><p>كلامب وحساسان يُركّبون على الوحدة خارج أوقات العمل.</p></div>
+        </li>
+        <li class="step">
+          <div class="step-media">
+            <svg viewBox="0 0 400 300" role="img" aria-label="حرارة الثلاجة ووقت تشغيل الكمبروسر مباشرة، تتحدّث كل دقيقة" style="font-family: inherit" direction="ltr">
+              <path d="M24 110 H376" stroke="#F97316" stroke-opacity="0.7" stroke-dasharray="6 6" fill="none"/>
+              <path d="M24 160 H376 M24 210 H376" stroke="rgba(255,255,255,0.06)" fill="none"/>
+              <text x="376" y="42" fill="#A1A1AA" font-size="14" text-anchor="end" direction="rtl">غرفة تبريد</text>
+              <text x="24" y="46" fill="#F4F4F5" font-size="26" font-weight="600">3.8°C</text>
+              <circle class="blink" cx="372" cy="62" r="4" fill="#22C55E"/>
+              <text x="362" y="66" fill="#71717A" font-size="12" text-anchor="end" direction="rtl">مباشر · كل 60 ثانية</text>
+              <text x="24" y="103" fill="#FF8A3D" font-size="11" text-anchor="end" direction="rtl">الحد 8°م</text>
+              <path class="draw" d="M24 176 C60 156 80 196 112 174 S170 156 200 178 S260 196 290 166 S350 156 376 172" stroke="#F4F4F5" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+              <g fill="#F97316" fill-opacity="0.55"><rect x="24" y="244" width="40" height="20" rx="4"/><rect x="84" y="244" width="34" height="20" rx="4"/><rect x="140" y="244" width="46" height="20" rx="4"/><rect x="206" y="244" width="38" height="20" rx="4"/><rect x="266" y="244" width="52" height="20" rx="4"/><rect x="336" y="244" width="40" height="20" rx="4"/></g>
+              <text x="376" y="284" fill="#71717A" font-size="11" text-anchor="end" direction="rtl">تشغيل الكمبروسر</text>
+            </svg>
+          </div>
+          <div class="step-body"><span class="step-num">02</span><h3>المراقبة</h3><p>قراءة كل دقيقة، محفوظة حتى لو انقطع الواي فاي.</p></div>
+        </li>
+        <li class="step">
+          <div class="step-media act" aria-hidden="true">
+            <div class="act-card in1"><span class="tag">افحص</span><div><b>الكمبروسر يشتغل طويلًا</b><span>غرفة التبريد 2 · الحرارة ضمن الحد</span></div></div>
+            <div class="act-card done in2"><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#0A0A0B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg></span><div><b>تم تحديد موعد فحص</b><span>الثلاثاء 9:00 · تنظيف المكثف</span></div></div>
+          </div>
+          <div class="step-body"><span class="step-num">03</span><h3>التحرّك</h3><p>تجاوز الحد أو تغيّر نمط عمل الكمبروسر يعني موعد فحص قبل العطل.</p></div>
+        </li>
+        <li class="step">
+          <div class="step-media"><img src="../assets/fixive-dashboard-sample.jpg" alt="منحنى الحرارة في لوحة متابعة Fixive" loading="lazy" style="object-position: center 62%"></div>
+          <div class="step-body"><span class="step-num">04</span><h3>التأكيد</h3><p>يُقارن الإصلاح بالقراءات، فتعرف أن الوحدة رجعت سليمة.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard" class="section wrap center" aria-labelledby="dash-title">
+      <p class="kicker">لوحة المتابعة</p>
+      <h2 id="dash-title" class="h2">كل وحدة، كل فرع، في شاشة واحدة.</h2>
+      <p class="lede">اعرف أي وحدة سليمة، وأيها تحتاج نظرة، وكم يتعب كل كمبروسر، من أي جوال.</p>
+      <div class="frame">
+        <div class="media"><img src="../assets/media/dashboard.jpg" alt="لوحة متابعة Fixive تعرض ملخص الوحدات والإحصاءات ومنحنى الحرارة (بيانات توضيحية)" loading="lazy" width="1600" height="1876"></div>
+      </div>
+      <ul class="features">
+        <li>حدّ حرارة لكل ثلاجة</li><li>كم يشتغل كل كمبروسر</li><li>تنزيل سجلات الحرارة</li><li>دخول للمالك والمدير</li>
+      </ul>
+    </section>
+
+    <!-- Who it's for -->
+    <section class="light-wrap" aria-labelledby="who-title">
+      <div class="light">
+        <div class="center">
+          <p class="kicker">لمن Fixive</p>
+          <h2 id="who-title" class="h2">لكل غرفة تبريد في منشأتك.</h2>
+        </div>
+        <div class="audiences">
+          <div><h3>المطاعم والمطابخ السحابية</h3><ul><li>غرف تبريد لا تحتمل العطل ليلة الخميس</li><li>نظرة واحدة على كل الفروع</li><li>زيارات مجدولة بدل بلاغات الطوارئ</li></ul></div>
+          <div><h3>الملاحم والبقالات</h3><ul><li>بضاعة غالية في الفريزرات</li><li>مراقبة طوال الليل والمحل مغلق</li><li>سجلات حرارة يمكنك تنزيلها</li></ul></div>
+          <div><h3>شركات التموين والمطابخ المركزية</h3><ul><li>غرف تبريد كبيرة وخسائر كبيرة</li><li>فحص الكمبروسر قبل الموسم</li><li>دليل على كل إصلاح</li></ul></div>
+          <div><h3>شركات صيانة التبريد</h3><ul><li>أضف المراقبة إلى عقودك</li><li>شغل مجدول جديد من عملائك الحاليين</li><li>عملاؤك يتصلون قبل العطل</li><li><a href="#pilot">تواصل معنا للشراكة</a></li></ul></div>
         </div>
       </div>
     </section>
 
-    <section id="problem" class="section split-section">
-      <div>
-        <p class="section-kicker">لماذا يهم ذلك</p>
-        <h2>معدات المطبخ لا تتعطل فجأة في الغالب. لكن إشارات الإنذار تمرّ دون أن يراها أحد.</h2>
-      </div>
-      <div class="pain-grid">
-        <article><i data-lucide="activity"></i><h3>اكتشف المشكلة مبكرًا</h3><p>كثيرًا ما تستمر المعدة في العمل وهي تحت إجهاد. قد تحافظ الثلاجة على حرارتها بينما يعمل الكمبروسر (الضاغط) بجهد متزايد. تراقب Fixive الحمل، لا الحرارة فقط.</p></article>
-        <article><i data-lucide="triangle-alert"></i><h3>التنبيه يصل للشخص المناسب</h3><p>لوحة متابعة واحدة لكل الوحدات والفروع، مع حد حرارة لكل ثلاجة. تنبيهات الجوال هي الخطوة التالية في التطوير.</p></article>
-        <article><i data-lucide="badge-check"></i><h3>توقف أقل، بالدليل</h3><p>زيارات مخططة بدل بلاغات الأعطال الطارئة، وقراءات قبل الإصلاح وبعده تبيّن هل عادت الوحدة إلى وضعها الطبيعي.</p></article>
-      </div>
-    </section>
-
-    <section id="workflow" class="section workflow-section">
-      <div class="section-heading">
-        <p class="section-kicker">كيف يعمل</p>
-        <h2>ركّب الحساس، راقب الوحدة، تحرّك مبكرًا، تأكّد من الإصلاح.</h2>
-      </div>
-      <div class="workflow-grid">
-        <article><span>01</span><h3>التركيب</h3><p>يُركّب حساس تيار (كلامب) حول السلك وحساسات حرارة على الوحدة، دون قطع أو فتح أي جزء من المعدة.</p></article>
-        <article><span>02</span><h3>المراقبة</h3><p>تؤخذ قراءة كل دقيقة وتُحفظ في الجهاز إذا انقطع الواي فاي، ثم تُرسل عند عودته.</p></article>
-        <article><span>03</span><h3>التحرك</h3><p>عند تجاوز الحد أو تغيّر نمط عمل الكمبروسر، يُحدَّد موعد فحص قبل أن يتحول الأمر إلى عطل.</p></article>
-        <article><span>04</span><h3>التأكد</h3><p>يُسجَّل الإصلاح ويُقارن بالقراءات، لتتأكد أن الوحدة عادت سليمة.</p></article>
+    <!-- FAQ -->
+    <section id="faq" class="section wrap faq" aria-labelledby="faq-title">
+      <h2 id="faq-title" class="h2 center" style="margin-top: 0">الأسئلة الشائعة</h2>
+      <div class="faq-list">
+        <details open><summary>هل يؤثر على ضمان المعدات؟</summary><p>لا يُقطع أو يُثقب أو يُفتح أي شيء. الكلامب يُركّب حول سلك كهرباء واحد، والحساسات توضع على جسم الثلاجة وأنبوب الكمبروسر.</p></details>
+        <details><summary>الواي فاي ضعيف في الخلف. هل يشتغل؟</summary><p>نعم. الجهاز يحفظ قراءاته ويرسلها فور عودة الإشارة. ونفحص قوة الإشارة وقت التركيب.</p></details>
+        <details><summary>مع أي معدات يعمل؟</summary><p>غرف التبريد والتجميد، والفريزرات الأفقية، والثلاجات العمودية، من أي ماركة أو عمر. وبعد التبريد تأتي معدات المطبخ الأخرى.</p></details>
+        <details><summary>من يقدر يشوف بياناتنا؟</summary><p>فقط من تعطيهم حساب دخول. قراءاتك ملكك، ولا نشاركها دون إذنك.</p></details>
+        <details><summary>ماذا تشمل التجربة؟</summary><p>نركّب الأجهزة على غرف التبريد التي تختارها، ونعطيك حساب دخول للوحة المتابعة، ونراجع القراءات معك في النهاية. بدون أي تكلفة أو التزام بالشراء.</p></details>
+        <details><summary>كم التكلفة بعد التجربة؟</summary><p>نتفق معك على سعر شهري بسيط لكل موقع قبل نهاية التجربة. وإذا لم تجده مفيدًا، نأخذ الأجهزة.</p></details>
+        <details><summary>من يعرف إذا صار خلل في الليل؟</summary><p>حاليًا تظهر الوحدة في لوحة المتابعة كـ«حارة» أو «غير متصلة». وتنبيهات الواتساب للمدير والفني يجري تفعيلها مع التجارب.</p></details>
+        <details><summary>كم يستغرق التركيب؟</summary><p>يتم خارج أوقات العمل، فيستمر مطبخك في العمل أثناء التركيب.</p></details>
+        <details><summary>ماذا يحدث بعد انقطاع الكهرباء؟</summary><p>تعرف Fixive هل رجع كل كمبروسر للعمل بعد عودة الكهرباء، فلا تمرّ وحدة متوقفة دون أن ينتبه لها أحد.</p></details>
       </div>
     </section>
 
-    <section id="built" class="section built-section">
-      <div class="section-heading">
-        <p class="section-kicker">ما تم بناؤه</p>
-        <h2>حساس يعمل ولوحة متابعة مباشرة.</h2>
-        <p>تم بناء Fixive Pilot 1.0، وحدة الحساس الحالية، واختبارها على ثلاجة عاملة. تدخل المواقع التجريبية إلى لوحة المتابعة لمشاهدة وحداتها.</p>
-      </div>
-      <div class="built-grid">
-        <figure><img src="../assets/fixive-sensor-board.jpg" alt="لوحة دارة حساس Fixive Pilot 1.0 مع تسمية أجزائها" loading="lazy"><figcaption>وحدة الحساس Fixive Pilot 1.0. تقرأ حرارة الثلاجة وحرارة خط الطرد وتيار الكمبروسر.</figcaption></figure>
-        <figure><img src="../assets/fixive-dashboard-sample.jpg" alt="تصميم لوحة متابعة Fixive يعرض حالة الوحدات والإحصاءات ومنحنى الحرارة" loading="lazy"><figcaption>تصميم لوحة المتابعة، ببيانات توضيحية. <a href="../dashboard/">دخول المواقع التجريبية من هنا.</a></figcaption></figure>
-      </div>
-    </section>
-
-    <section id="roadmap" class="section roadmap-section">
-      <div class="section-heading">
-        <p class="section-kicker">خارطة الطريق</p>
-        <h2>ما يعمل الآن، وما القادم.</h2>
-      </div>
-      <div class="schedule-list">
-        <div class="schedule-item"><time><b>1</b>الآن</time><div><h3>مراقبة الحرارة والكمبروسر</h3><p>وحدات التبريد في المواقع التجريبية، مع لوحة متابعة وحدّ لكل ثلاجة</p></div><span>الآن</span></div>
-        <div class="schedule-item"><time><b>2</b>التالي</time><div><h3>تنبيهات الجوال ومواقع أكثر</h3><p>تنبيهات للشخص المناسب، وتجارب في الأحساء والدمام والرياض</p></div><span>التالي</span></div>
-        <div class="schedule-item"><time><b>3</b>لاحقًا</time><div><h3>معدات مطبخ أخرى، استهلاك الطاقة، وإنذار مبكر بالأعطال</h3><p>ما بعد التبريد، عندما تدعمه بيانات التجارب. غير متاح حاليًا.</p></div><span>لاحقًا</span></div>
-      </div>
-    </section>
-
-    <section id="pilot" class="section pilot-section">
-      <div class="section-heading">
-        <p class="section-kicker">التجربة</p>
-        <h2>تجربة مجانية، تبدأ بمعدات التبريد لديك.</h2>
-      </div>
-      <div class="benefit-grid">
-        <article><i data-lucide="thermometer"></i><h3>وحداتك تحت المراقبة</h3><p>نركّب الحساسات على ثلاجات وفريزرات مختارة ونعطيك حساب دخول للوحة المتابعة. التجربة مجانية ودون أي التزام بالشراء.</p></article>
-        <article><i data-lucide="search-check"></i><h3>خدمة يقودها الفني</h3><p>المراقبة تحدد متى يلزم الفحص. والقيمة الحقيقية في زيارة الصيانة والمتابعة بعدها.</p></article>
-        <article><i data-lucide="handshake"></i><h3>لشركاء الخدمة</h3><p>شركات صيانة التبريد وأنظمة نقاط البيع: الوحدات المراقَبة تعطي عملاءكم سببًا للاتصال قبل العطل. تواصلوا معنا لبحث التعاون.</p></article>
-      </div>
-    </section>
-
-    <section id="waitlist-form-section" class="section form-section">
-      <div class="form-card">
-        <div>
-          <p class="section-kicker">انضم للتجربة</p>
-          <h2>اطلب تجربة مجانية لمراقبة معداتك.</h2>
-          <p>نبحث عن مطاعم ومحلات مواد غذائية في الأحساء والدمام والرياض. تبدأ التجربة بالثلاجات والفريزرات وغرف التبريد لديك.</p>
+    <!-- Pilot -->
+    <section id="pilot" class="section wrap pilot" aria-labelledby="pilot-title">
+      <div class="pilot-card">
+        <div class="pilot-copy">
+          <h2 id="pilot-title" class="h2">ابدأ بتجربة مجانية.</h2>
+          <p class="promise">بدون تكلفة وبدون عقد. وإذا لم تكن مفيدة، نأخذ الأجهزة.</p>
+          <p class="muted">للمطاعم والمنشآت الغذائية في الأحساء والدمام والرياض. نبدأ بالثلاجات والفريزرات وغرف التبريد لديك.</p>
+          <a class="btn btn-ghost" data-whatsapp href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>راسلنا على واتساب</a>
         </div>
         <form id="waitlist-form" action="https://formsubmit.co/ajax/nhlcvsbus@gmail.com" method="POST">
           <input type="hidden" name="page_language" value="Arabic">
-          <div class="form-grid">
-            <label for="form-name">الاسم *<input id="form-name" name="name" type="text" required placeholder="طارق المنصور"></label>
-            <label for="form-brand">اسم المنشأة *<input id="form-brand" name="brand" type="text" required placeholder="مطاعم المشوى الذهبي"></label>
-            <label for="form-outlets">عدد الفروع *<select id="form-outlets" name="outlets" required><option value="1-2 Outlets">فرع أو فرعان</option><option value="3-5 Outlets">3 - 5 فروع</option><option value="6-15 Outlets">6 - 15 فرعًا</option><option value="16+ Outlets (Fleet / Cloud Kitchen)">16 فرعًا فأكثر / مطابخ سحابية</option></select></label>
-            <label for="form-city">المدينة *<select id="form-city" name="city" required><option value="Al Ahsa">الأحساء</option><option value="Dammam / Khobar">الدمام / الخبر</option><option value="Riyadh">الرياض</option><option value="Jeddah">جدة</option><option value="Eastern Province">المنطقة الشرقية (أخرى)</option><option value="Other KSA City">مدينة أخرى في المملكة</option></select></label>
-          </div>
-          <label for="form-whatsapp">رقم الواتساب *<input id="form-whatsapp" name="whatsapp" type="tel" required placeholder="+966 5X XXX XXXX"></label>
-          <label class="consent-row"><input type="checkbox" name="contact_consent" required><span>أوافق على أن تتواصل معي Fixive بخصوص البحث والتحقق من مراقبة الحالة وتجربة صيانة وقائية محتملة. هذا ليس حجز خدمة ولا التزامًا بالشراء.</span></label>
-          <button class="primary-button full-width" type="submit">إرسال الطلب</button>
-          <p class="form-disclaimer">Fixive حاليًا في مرحلة التحقق من النموذج الأولي ولا تقدّم خدمات تجارية بعد. دقة المراقبة وإجراءات الصيانة الوقائية والتحقق بعد الخدمة والتغطية والأسعار كلها مرهونة بنتائج التجارب.</p>
+          <label class="field" for="form-name">الاسم<input id="form-name" name="name" type="text" autocomplete="name" required placeholder="طارق المنصور"></label>
+          <label class="field" for="form-brand">اسم المنشأة<input id="form-brand" name="brand" type="text" autocomplete="organization" required placeholder="مطاعم المشوى الذهبي"></label>
+          <label class="field" for="form-city">المدينة<select id="form-city" name="city" required><option value="Al Ahsa">الأحساء</option><option value="Dammam / Khobar">الدمام / الخبر</option><option value="Riyadh">الرياض</option><option value="Other">أخرى</option></select></label>
+          <label class="field" for="form-units">غرف التبريد والفريزرات<select id="form-units" name="units" required><option value="1-2">1 – 2</option><option value="3-5">3 – 5</option><option value="6-10">6 – 10</option><option value="10+">أكثر من 10</option></select></label>
+          <label class="field full" for="form-whatsapp">رقم الواتساب<input id="form-whatsapp" name="whatsapp" type="tel" autocomplete="tel" required placeholder="+966 5X XXX XXXX"></label>
+          <label class="consent full"><input type="checkbox" name="contact_consent" required><span>أوافق أن تتواصل معي Fixive بخصوص التجربة. هذا ليس حجزًا ولا شراءً.</span></label>
+          <button class="btn btn-primary full" type="submit">اطلب تجربة مجانية</button>
         </form>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div><strong>Fixive</strong><p>مراقبة معدات المطابخ والصيانة الوقائية للمطاعم ومحلات المواد الغذائية في السعودية، بدءًا بالتبريد.</p></div>
-    <div><a href="mailto:nhlcvsbus@gmail.com">nhlcvsbus@gmail.com</a> &middot; <a href="../dashboard/">دخول لوحة المتابعة</a><p>مفهوم في مرحلة تجريبية. لن تبدأ الخدمات التجارية إلا بعد تأسيس الشركة نظاميًا واستخراج التراخيص اللازمة في المملكة.</p></div>
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="الصفحة الرئيسية لـ Fixive"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="32" fill="#F97316"/><path d="M22 50V16H46" stroke="#0b0f16" stroke-width="6.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 33H29L33 25L38 41L41 33H46" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Fixive</span></a>
+        <p>مراقبة معدات المطابخ والصيانة الوقائية. الأحساء، المملكة العربية السعودية.</p>
+      </div>
+      <div class="footer-col"><b>المنتج</b><a href="#how">كيف يعمل</a><a href="#unit">الجهاز</a><a href="#dashboard">لوحة المتابعة</a><a href="#faq">الأسئلة الشائعة</a></div>
+      <div class="footer-col"><b>للعملاء</b><a href="#pilot">اطلب تجربة مجانية</a><a href="#pilot">شركاء الصيانة</a><a href="../dashboard/">دخول لوحة المتابعة</a></div>
+      <div class="footer-col"><b>تواصل</b><a href="mailto:nhlcvsbus@gmail.com" dir="ltr">nhlcvsbus@gmail.com</a><a data-whatsapp href="#">واتساب</a><a href="../" lang="en" hreflang="en">English</a></div>
+    </div>
+    <div class="wrap footer-base">
+      <span>© 2026 Fixive. تبدأ الخدمات التجارية بعد الترخيص في المملكة العربية السعودية.</span>
+    </div>
   </footer>
 
   <div id="confirmation-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="confirmation-title">
     <div class="modal-card">
-      <i data-lucide="check-circle-2"></i>
+      <span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="#0A0A0B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg></span>
       <h3 id="confirmation-title">تم استلام طلبك</h3>
-      <p>شكرًا لك، <span id="modal-user-name"></span>. استلمنا طلب <span id="modal-brand-name"></span> في <span id="modal-city"></span>.</p>
-      <button id="copy-link-btn" class="secondary-button full-width" type="button"><i data-lucide="share-2"></i> شارك صفحة تجربة Fixive</button>
-      <button id="close-modal-btn" class="primary-button full-width" type="button">تم</button>
+      <p>شكرًا لك، <span id="modal-user-name"></span>. سنتواصل معك على الواتساب بخصوص تجربة <span id="modal-brand-name"></span> في <span id="modal-city"></span>.</p>
+      <button id="close-modal-btn" class="btn btn-primary" type="button">تم</button>
     </div>
   </div>
   <script src="../app.js"></script>

@@ -1,147 +1,112 @@
 /**
- * Fixive - Preventive Maintenance Landing Page Logic
+ * Fixive site: mobile menu, WhatsApp links and the pilot request form.
+ * Shared by index.html and ar/index.html.
  */
+
+// Business WhatsApp number in international format without + or spaces, e.g. '9665XXXXXXXX'.
+// While it is empty, every WhatsApp button on the site stays hidden.
+const WHATSAPP_NUMBER = '';
+const FORM_ENDPOINT = 'https://formsubmit.co/ajax/nhlcvsbus@gmail.com';
 
 document.addEventListener('DOMContentLoaded', () => {
   const AR = document.documentElement.lang === 'ar';
   const t = (en, ar) => (AR ? ar : en);
 
-  // 1. Initialize Lucide Icons
-  if (window.lucide) {
-    lucide.createIcons();
+  // 1. WhatsApp links
+  document.querySelectorAll('[data-whatsapp]').forEach((link) => {
+    if (!WHATSAPP_NUMBER) {
+      link.classList.add('hidden');
+      return;
+    }
+    const text = t('Hello Fixive, I would like to ask about a pilot.', 'مرحبًا Fixive، أرغب بالسؤال عن التجربة.');
+    link.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+    link.target = '_blank';
+    link.rel = 'noopener';
+  });
+
+  // 2. Mobile menu
+  const menuButton = document.getElementById('mobile-menu-btn');
+  const menu = document.getElementById('mobile-menu');
+  if (menuButton && menu) {
+    const setOpen = (open) => {
+      menu.classList.toggle('hidden', !open);
+      menuButton.setAttribute('aria-expanded', String(open));
+      menuButton.setAttribute('aria-label', open ? t('Close menu', 'إغلاق القائمة') : t('Open menu', 'فتح القائمة'));
+    };
+    menuButton.addEventListener('click', () => setOpen(menu.classList.contains('hidden')));
+    menu.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => setOpen(false)));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
   }
 
-  // 2. Mobile Menu Toggle
-  const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-  const mobileMenu = document.getElementById('mobile-menu');
+  // 3. Pilot request form
+  const form = document.getElementById('waitlist-form');
+  const modal = document.getElementById('confirmation-modal');
+  const closeButton = document.getElementById('close-modal-btn');
+  const value = (id) => (document.getElementById(id)?.value || '').trim();
 
-  if (mobileMenuBtn && mobileMenu) {
-    mobileMenuBtn.addEventListener('click', () => {
-      mobileMenu.classList.toggle('hidden');
-    });
+  const closeModal = () => modal && modal.classList.add('hidden');
 
-    // Close mobile menu when clicking a link
-    const mobileLinks = mobileMenu.querySelectorAll('a');
-    mobileLinks.forEach(link => {
-      link.addEventListener('click', () => {
-        mobileMenu.classList.add('hidden');
-      });
-    });
-  }
-
-  // 3. Pilot application form handling
-  const waitlistForm = document.getElementById('waitlist-form');
-  const confirmationModal = document.getElementById('confirmation-modal');
-  const closeModalBtn = document.getElementById('close-modal-btn');
-
-  if (waitlistForm) {
-    waitlistForm.addEventListener('submit', async (e) => {
+  if (form) {
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
+      const name = value('form-name');
+      const brand = value('form-brand');
+      const city = value('form-city');
+      const units = value('form-units');
+      const whatsapp = value('form-whatsapp');
 
-      const fullName = document.getElementById('form-name').value.trim();
-      const brandName = document.getElementById('form-brand').value.trim();
-      const outlets = document.getElementById('form-outlets').value;
-      const city = document.getElementById('form-city').value;
-      const whatsapp = document.getElementById('form-whatsapp') ? document.getElementById('form-whatsapp').value.trim() : '';
-
-      if (!fullName || !brandName || !whatsapp) {
+      if (!name || !brand || !whatsapp) {
         alert(t('Please fill out all required fields.', 'يرجى تعبئة جميع الحقول المطلوبة.'));
         return;
       }
 
-      const submitBtn = waitlistForm.querySelector('button[type="submit"]');
-      const originalBtnText = submitBtn ? submitBtn.innerHTML : '';
-      if (submitBtn) {
-        submitBtn.disabled = true;
-        submitBtn.innerHTML = `<i data-lucide="loader-2" class="w-5 h-5 animate-spin inline mr-2"></i> ${t('Submitting Enquiry...', 'جارٍ الإرسال...')}`;
-        if (window.lucide) lucide.createIcons();
+      const submit = form.querySelector('button[type="submit"]');
+      const label = submit ? submit.textContent : '';
+      if (submit) {
+        submit.disabled = true;
+        submit.textContent = t('Sending…', 'جارٍ الإرسال…');
       }
 
-      // Build form submission payload
-      const formData = new FormData(waitlistForm);
-      formData.append('_subject', `New Fixive Preventive Maintenance Pilot Interest from ${brandName} (${city})`);
-      formData.append('_template', 'table');
-      formData.append('_captcha', 'false');
+      const data = new FormData(form);
+      data.append('_subject', `New Fixive pilot request from ${brand} (${city}, ${units} cold units)`);
+      data.append('_template', 'table');
+      data.append('_captcha', 'false');
 
-      // Dispatch payload to nhlcvsbus@gmail.com
-      let submissionSucceeded = false;
+      let sent = false;
       try {
-        const response = await fetch('https://formsubmit.co/ajax/nhlcvsbus@gmail.com', {
-          method: 'POST',
-          headers: {
-            'Accept': 'application/json'
-          },
-          body: formData
-        });
-
-        const data = await response.json();
-        if (data && data.success === 'false' && data.message && data.message.includes('Activation')) {
-          console.warn('FormSubmit activation required for domain:', window.location.origin);
-          // If activation is pending, allow native form submission to open FormSubmit activation notice page
-          if (waitlistForm.action) {
-            waitlistForm.submit();
-            return;
-          }
+        const response = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { Accept: 'application/json' }, body: data });
+        const result = await response.json();
+        if (result && result.success === 'false' && result.message && result.message.includes('Activation')) {
+          // FormSubmit needs the inbox owner to activate this domain once; its own page explains this.
+          console.warn('FormSubmit activation required for', window.location.origin);
+          form.submit();
+          return;
         }
-        submissionSucceeded = response.ok && data && data.success !== 'false';
+        sent = response.ok && result && result.success !== 'false';
+        if (!sent) throw new Error(result && result.message ? result.message : `HTTP ${response.status}`);
       } catch (err) {
-        console.warn('Enquiry mail API notice:', err);
-        alert(t('We could not send your application. Please try again or contact Fixive by email.', 'تعذّر إرسال طلبك. حاول مرة أخرى أو تواصل مع Fixive بالبريد الإلكتروني.'));
+        console.warn('Pilot request failed:', err);
+        alert(t('We could not send your request. Please try again, or contact Fixive by email.', 'تعذّر إرسال طلبك. حاول مرة أخرى أو تواصل مع Fixive بالبريد الإلكتروني.'));
       } finally {
-        if (submitBtn) {
-          submitBtn.disabled = false;
-          submitBtn.innerHTML = originalBtnText;
-          if (window.lucide) lucide.createIcons();
+        if (submit) {
+          submit.disabled = false;
+          submit.textContent = label;
         }
       }
 
-      if (!submissionSucceeded) return;
-
-      // Update modal details dynamically
-      document.getElementById('modal-user-name').textContent = fullName;
-      document.getElementById('modal-brand-name').textContent = brandName;
-      document.getElementById('modal-city').textContent = city;
-
-      // Show confirmation modal
-      if (confirmationModal) {
-        confirmationModal.classList.remove('hidden');
-        confirmationModal.classList.add('flex');
-      }
-
-      // Reset form
-      waitlistForm.reset();
+      if (!sent || !modal) return;
+      document.getElementById('modal-user-name').textContent = name;
+      document.getElementById('modal-brand-name').textContent = brand;
+      document.getElementById('modal-city').textContent = document.getElementById('form-city').selectedOptions[0]?.textContent || city;
+      modal.classList.remove('hidden');
+      closeButton && closeButton.focus();
+      form.reset();
     });
   }
 
-  if (closeModalBtn && confirmationModal) {
-    closeModalBtn.addEventListener('click', () => {
-      confirmationModal.classList.add('hidden');
-      confirmationModal.classList.remove('flex');
-    });
-
-    confirmationModal.addEventListener('click', (e) => {
-      if (e.target === confirmationModal) {
-        confirmationModal.classList.add('hidden');
-        confirmationModal.classList.remove('flex');
-      }
-    });
-  }
-
-  // 4. Copy Referral/Waitlist Link
-  const copyLinkBtn = document.getElementById('copy-link-btn');
-  if (copyLinkBtn) {
-    copyLinkBtn.addEventListener('click', () => {
-      navigator.clipboard.writeText(window.location.href).then(() => {
-        const originalText = copyLinkBtn.innerHTML;
-        copyLinkBtn.innerHTML = `<i data-lucide="check" class="w-4 h-4 text-emerald-400 inline mr-1"></i> ${t('Copied to Clipboard!', 'تم نسخ الرابط')}`;
-        if (window.lucide) lucide.createIcons();
-        setTimeout(() => {
-          copyLinkBtn.innerHTML = originalText;
-          if (window.lucide) lucide.createIcons();
-        }, 2500);
-      }).catch(() => {
-        alert('Waitlist link URL: ' + window.location.href);
-      });
-    });
+  if (modal) {
+    closeButton && closeButton.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
   }
 });
